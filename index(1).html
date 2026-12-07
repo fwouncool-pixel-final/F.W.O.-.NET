@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>FWO | First Wave Operatives</title>
+  <meta name="description" content="First Wave Operatives (FWO) is a security company that arrives before trouble does.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="FWO home">FWO</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#deploy">How we deploy</a>
+      <a href="#contact" class="nav-cta">Request a briefing</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="hero-name">First Wave Operatives</p>
+        <h1>We arrive before the trouble does.</h1>
+        <p class="hero-sub">FWO is a security company for people and places that can't afford to react late. Trained teams, clear plans, and eyes on your site around the clock.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Request a briefing</a>
+          <a class="btn btn-ghost" href="#services">See what we do</a>
+        </div>
+        <ul class="status" aria-label="Live coverage">
+          <li><span class="dot"></span>Control room staffed 24/7</li>
+          <li><span class="dot"></span>Mobile response teams on call</li>
+        </ul>
+      </div>
+
+      <div class="radar" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <circle cx="200" cy="200" r="195"/>
+          <circle cx="200" cy="200" r="145"/>
+          <circle cx="200" cy="200" r="95"/>
+          <circle cx="200" cy="200" r="45"/>
+          <line x1="200" y1="5" x2="200" y2="395"/>
+          <line x1="5" y1="200" x2="395" y2="200"/>
+          <line x1="62" y1="62" x2="338" y2="338"/>
+          <line x1="338" y1="62" x2="62" y2="338"/>
+        </svg>
+        <div class="sweep"></div>
+        <span class="blip b1"></span>
+        <span class="blip b2"></span>
+        <span class="blip b3 alert"></span>
+        <span class="center"></span>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <h2>What we protect, and how</h2>
+      <ul class="service-list">
+        <li>
+          <h3>Site security</h3>
+          <p>Uniformed officers for offices, warehouses, construction sites, and retail. Access control, patrols, and incident logs handled for you.</p>
+        </li>
+        <li>
+          <h3>Event security</h3>
+          <p>Crowd management, entry screening, and VIP areas for concerts, conferences, and private events of any size.</p>
+        </li>
+        <li>
+          <h3>Executive protection</h3>
+          <p>Discreet close protection for leaders and public figures, including route planning and advance work at every venue.</p>
+        </li>
+        <li>
+          <h3>Risk assessments</h3>
+          <p>We walk your site, find the weak points, and give you a written plan with priorities and costs.</p>
+        </li>
+        <li>
+          <h3>Monitoring and response</h3>
+          <p>Round-the-clock alarm and camera monitoring with a mobile team ready to be on site fast.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="deploy" id="deploy">
+      <div class="deploy-intro">
+        <h2>How we deploy</h2>
+        <p>Every job follows the same four steps, so you always know what happens next.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Assess</h3><p>We visit, map the risks, and agree on what matters most.</p></li>
+        <li><h3>Plan</h3><p>You get a written security plan with named roles and response times.</p></li>
+        <li><h3>Deploy</h3><p>Briefed, vetted operatives take position before you open your doors.</p></li>
+        <li><h3>Report</h3><p>Clear reports after every shift, and a review whenever something changes.</p></li>
+      </ol>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-copy">
+        <h2>Tell us what needs protecting.</h2>
+        <p>Send a few details and an FWO lead will contact you within one business day.</p>
+      </div>
+
+      <form class="contact-form" action="https://formsubmit.co/denisdagher30@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New FWO briefing request">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_autoresponse" value="Thanks for contacting First Wave Operatives (FWO). We received your request and an FWO lead will contact you within one business day. If your matter is urgent, please reply to this email and say so.">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="need">What do you need secured?</label>
+        <textarea id="need" name="message" rows="4" required></textarea>
+
+        <button type="submit" class="btn btn-primary">Send request</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="logo">FWO</p>
+    <p>First Wave Operatives. Licensed, insured, and on call.</p>
+    <p>&copy; 2026 First Wave Operatives</p>
+  </footer>
+
+</body>
+</html>
